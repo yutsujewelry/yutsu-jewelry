@@ -1,0 +1,391 @@
+# TOTO JE ZOZNAM PRODUKTOV. Riadky, ktoré začínajú znakom #, stránka ignoruje.
+#
+# NOVÝ PRODUKT: skopírujte celý blok od NÁZOV po POPIS, vložte ho na koniec a prepíšte.
+# ZMAZANIE: vymažte celý blok.
+# FOTKA: názov súboru, ktorý ste nahrali na GitHub, napríklad nausnice1.jpg
+#        Viac fotiek oddeľte čiarkou. Ak je riadok prázdny, ukáže sa kresba.
+# SKLADOM: počet kusov. Pri 0 sa ukáže Vypredané.
+# KATEGÓRIA: náušnice, náhrdelníky, náramky, retiazky, krúžky alebo prívesky
+#            Retiazky, krúžky a prívesky sa ukážu aj v konfigurátore.
+# KRESBA: ako šperk vyzerá v konfigurátore. Pri retiazke jemná, článková alebo pancierová,
+#         pri krúžku hladký, zdobený alebo oválny. Pri prívesku s fotkou sa použije fotka.
+
+E-MAIL:
+TELEFÓN:
+INSTAGRAM:
+MINIMUM KUSOV: 3
+DOPRAVA: Výdajné miesto = 2,99, Kuriér na adresu = 3,99
+
+O NÁS:
+YUTSU. je značka pre všetkých, ktorí veria, že aj malý detail môže mať veľký význam.
+
+Našou srdcovou kolekciou sú personalizované šperky s jedinečným mechanizmom otváracieho krúžku. Vďaka nemu si môžete jednoducho pridávať, meniť a kombinovať prívesky podľa vlastnej predstavy.
+
+Každý prívesok môže symbolizovať spomienku, človeka, zážitok, sen alebo niečo, čo má pre vás osobitný význam. Vytvorte si šperk, ktorý nebude mať nikto iný. Šperk, ktorý sa bude meniť spolu s vami a postupne rozprávať váš vlastný príbeh.
+
+Veríme v nadčasovú eleganciu, slobodu kombinovania a krásu individuality.
+
+YUTSU. – BE YOURSELF.
+Váš štýl. Váš príbeh. Váš šperk.
+
+---
+NÁZOV: Strieborný 925/100 náramok pozlátený 14k zlatom
+CENA: 19,99
+KATEGÓRIA: náramky
+SKLADOM: 10
+FOTKA: naramok1.jpg
+POPIS: Elegantný šperk zo striebra 925 so žiarivými zirkónmi a ochrannou povrchovou vrstvou, ktorá pomáha predchádzať zmene farby. Nadčasový dizajn na každodenné nosenie aj výnimočné príležitosti.
+
+---
+NÁZOV: Zlaté náušnice so zirkónmi
+CENA: 9,99
+KATEGÓRIA: náušnice
+SKLADOM: 10
+FOTKA: nausnice1.jpg
+POPIS: Oblé náušnice husto posiate žiarivými zirkónmi. Sem doplňte materiál a rozmery.
+
+---
+NÁZOV: Zatočené náušnice so zirkónmi
+CENA: 9,99
+KATEGÓRIA: náušnice
+SKLADOM: 10
+FOTKA: nausnice2.jpg
+POPIS: Jemne zatočené náušnice s dvoma radmi zirkónov. Sem doplňte materiál a rozmery.
+
+---
+NÁZOV: Náušnice 3
+CENA: 9,99
+KATEGÓRIA: náušnice
+SKLADOM: 10
+FOTKA:
+POPIS: Sem napíšte krátky popis produktu.
+
+---
+NÁZOV: Náušnice 4
+CENA: 9,99
+KATEGÓRIA: náušnice
+SKLADOM: 10
+FOTKA:
+POPIS: Sem napíšte krátky popis produktu.
+
+---
+NÁZOV: Náušnice 5
+CENA: 9,99
+KATEGÓRIA: náušnice
+SKLADOM: 10
+FOTKA:
+POPIS: Sem napíšte krátky popis produktu.
+
+---
+NÁZOV: Náušnice 6
+CENA: 9,99
+KATEGÓRIA: náušnice
+SKLADOM: 10
+FOTKA:
+POPIS: Sem napíšte krátky popis produktu.
+
+---
+NÁZOV: Náhrdelník s kvetom a kameňmi
+CENA: 14,99
+KATEGÓRIA: náhrdelníky
+SKLADOM: 10
+FOTKA: nahrdelnik1.jpg
+POPIS: Náhrdelník s krúžkom a tromi príveskami: kvet, jantárový a modrý kameň. Sem doplňte materiál a rozmery.
+
+---
+NÁZOV: Náhrdelník 2
+CENA: 9,99
+KATEGÓRIA: náhrdelníky
+SKLADOM: 10
+FOTKA:
+POPIS: Sem napíšte krátky popis produktu.
+
+---
+NÁZOV: Náhrdelník 3
+CENA: 9,99
+KATEGÓRIA: náhrdelníky
+SKLADOM: 10
+FOTKA:
+POPIS: Sem napíšte krátky popis produktu.
+
+---
+NÁZOV: Náhrdelník 4
+CENA: 9,99
+KATEGÓRIA: náhrdelníky
+SKLADOM: 10
+FOTKA:
+POPIS: Sem napíšte krátky popis produktu.
+
+---
+NÁZOV: Náhrdelník 5
+CENA: 9,99
+KATEGÓRIA: náhrdelníky
+SKLADOM: 10
+FOTKA:
+POPIS: Sem napíšte krátky popis produktu.
+
+---
+NÁZOV: Náhrdelník 6
+CENA: 9,99
+KATEGÓRIA: náhrdelníky
+SKLADOM: 10
+FOTKA:
+POPIS: Sem napíšte krátky popis produktu.
+
+---
+NÁZOV: Náramok 2
+CENA: 9,99
+KATEGÓRIA: náramky
+SKLADOM: 10
+FOTKA:
+POPIS: Sem napíšte krátky popis produktu.
+
+---
+NÁZOV: Náramok 3
+CENA: 9,99
+KATEGÓRIA: náramky
+SKLADOM: 10
+FOTKA:
+POPIS: Sem napíšte krátky popis produktu.
+
+---
+NÁZOV: Náramok 4
+CENA: 9,99
+KATEGÓRIA: náramky
+SKLADOM: 10
+FOTKA:
+POPIS: Sem napíšte krátky popis produktu.
+
+---
+NÁZOV: Jemná retiazka
+CENA: 6,99
+KATEGÓRIA: retiazky
+SKLADOM: 10
+FOTKA:
+KRESBA: jemná
+POPIS: Sem napíšte krátky popis produktu.
+
+---
+NÁZOV: Článková retiazka
+CENA: 7,99
+KATEGÓRIA: retiazky
+SKLADOM: 10
+FOTKA:
+KRESBA: článková
+POPIS: Sem napíšte krátky popis produktu.
+
+---
+NÁZOV: Pancierová retiazka
+CENA: 8,99
+KATEGÓRIA: retiazky
+SKLADOM: 10
+FOTKA:
+KRESBA: pancierová
+POPIS: Sem napíšte krátky popis produktu.
+
+---
+NÁZOV: Hladký krúžok
+CENA: 3,99
+KATEGÓRIA: krúžky
+SKLADOM: 10
+FOTKA:
+KRESBA: hladký
+POPIS: Sem napíšte krátky popis produktu.
+
+---
+NÁZOV: Zdobený krúžok
+CENA: 5,99
+KATEGÓRIA: krúžky
+SKLADOM: 10
+FOTKA:
+KRESBA: zdobený
+POPIS: Sem napíšte krátky popis produktu.
+
+---
+NÁZOV: Oválny krúžok
+CENA: 4,99
+KATEGÓRIA: krúžky
+SKLADOM: 10
+FOTKA:
+KRESBA: oválny
+POPIS: Sem napíšte krátky popis produktu.
+
+---
+NÁZOV: Hviezda
+CENA: 2,99
+KATEGÓRIA: prívesky
+SKLADOM: 10
+FOTKA:
+KRESBA: hviezda
+POPIS: Sem napíšte krátky popis produktu.
+
+---
+NÁZOV: Perla
+CENA: 3,49
+KATEGÓRIA: prívesky
+SKLADOM: 10
+FOTKA:
+KRESBA: perla
+POPIS: Sem napíšte krátky popis produktu.
+
+---
+NÁZOV: Srdce
+CENA: 2,49
+KATEGÓRIA: prívesky
+SKLADOM: 10
+FOTKA:
+KRESBA: srdce
+POPIS: Sem napíšte krátky popis produktu.
+
+---
+NÁZOV: Mesiac
+CENA: 2,99
+KATEGÓRIA: prívesky
+SKLADOM: 10
+FOTKA:
+KRESBA: mesiac
+POPIS: Sem napíšte krátky popis produktu.
+
+---
+NÁZOV: Krížik
+CENA: 2,99
+KATEGÓRIA: prívesky
+SKLADOM: 10
+FOTKA:
+KRESBA: krížik
+POPIS: Sem napíšte krátky popis produktu.
+
+---
+NÁZOV: Oko
+CENA: 3,49
+KATEGÓRIA: prívesky
+SKLADOM: 10
+FOTKA:
+KRESBA: oko
+POPIS: Sem napíšte krátky popis produktu.
+
+---
+NÁZOV: Mušľa
+CENA: 2,49
+KATEGÓRIA: prívesky
+SKLADOM: 10
+FOTKA:
+KRESBA: mušľa
+POPIS: Sem napíšte krátky popis produktu.
+
+---
+NÁZOV: Kvet
+CENA: 2,99
+KATEGÓRIA: prívesky
+SKLADOM: 10
+FOTKA:
+KRESBA: kvet
+POPIS: Sem napíšte krátky popis produktu.
+
+---
+NÁZOV: Motýľ
+CENA: 3,49
+KATEGÓRIA: prívesky
+SKLADOM: 10
+FOTKA:
+KRESBA: motýľ
+POPIS: Sem napíšte krátky popis produktu.
+
+---
+NÁZOV: Kľúč
+CENA: 1,99
+KATEGÓRIA: prívesky
+SKLADOM: 10
+FOTKA:
+KRESBA: kľúč
+POPIS: Sem napíšte krátky popis produktu.
+
+---
+NÁZOV: Koruna
+CENA: 2,99
+KATEGÓRIA: prívesky
+SKLADOM: 10
+FOTKA:
+KRESBA: koruna
+POPIS: Sem napíšte krátky popis produktu.
+
+---
+NÁZOV: Slnko
+CENA: 3,49
+KATEGÓRIA: prívesky
+SKLADOM: 10
+FOTKA:
+KRESBA: slnko
+POPIS: Sem napíšte krátky popis produktu.
+
+---
+NÁZOV: Lístok
+CENA: 1,99
+KATEGÓRIA: prívesky
+SKLADOM: 10
+FOTKA:
+KRESBA: lístok
+POPIS: Sem napíšte krátky popis produktu.
+
+---
+NÁZOV: Modrá kvapka
+CENA: 3,99
+KATEGÓRIA: prívesky
+SKLADOM: 10
+FOTKA:
+KRESBA: kvapka
+POPIS: Sem napíšte krátky popis produktu.
+
+---
+NÁZOV: Zelený kameň
+CENA: 3,99
+KATEGÓRIA: prívesky
+SKLADOM: 10
+FOTKA:
+KRESBA: smaragd
+POPIS: Sem napíšte krátky popis produktu.
+
+---
+NÁZOV: Modrý kameň
+CENA: 3,49
+KATEGÓRIA: prívesky
+SKLADOM: 10
+FOTKA:
+KRESBA: akvamarín
+POPIS: Sem napíšte krátky popis produktu.
+
+---
+NÁZOV: Ružové srdce
+CENA: 3,99
+KATEGÓRIA: prívesky
+SKLADOM: 10
+FOTKA:
+KRESBA: ružový
+POPIS: Sem napíšte krátky popis produktu.
+
+---
+NÁZOV: Medailón
+CENA: 2,49
+KATEGÓRIA: prívesky
+SKLADOM: 10
+FOTKA:
+KRESBA: medailón
+POPIS: Sem napíšte krátky popis produktu.
+
+---
+NÁZOV: Nekonečno
+CENA: 1,99
+KATEGÓRIA: prívesky
+SKLADOM: 10
+FOTKA:
+KRESBA: nekonečno
+POPIS: Sem napíšte krátky popis produktu.
+
+---
+NÁZOV: Minca s hviezdou
+CENA: 2,99
+KATEGÓRIA: prívesky
+SKLADOM: 10
+FOTKA:
+KRESBA: minca
+POPIS: Sem napíšte krátky popis produktu.
