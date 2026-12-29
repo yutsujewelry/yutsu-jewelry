@@ -1,20 +1,55 @@
 # TOTO JE ZOZNAM PRODUKTOV. Riadky, ktoré začínajú znakom #, stránka ignoruje.
 #
-# NOVÝ PRODUKT: skopírujte celý blok od NÁZOV po POPIS, vložte ho na koniec a prepíšte.
+# NOVÝ PRODUKT: skopírujte celý blok od --- po POPIS, vložte ho na koniec a prepíšte.
+#               Keď má fotku, ukáže sa ako prvý v novinkách na domovskej stránke.
+# PORADIE: stránka za tlačidlom NAKUPOVAŤ ukazuje šperky v poradí ako v tomto zozname,
+#          najpredávanejšie preto dajte navrch.
 # ZMAZANIE: vymažte celý blok.
 # FOTKA: názov súboru, ktorý ste nahrali na GitHub, napríklad nausnice1.jpg
-#        Viac fotiek oddeľte čiarkou. Ak je riadok prázdny, ukáže sa kresba.
-# SKLADOM: počet kusov. Pri 0 sa ukáže Vypredané.
-# KATEGÓRIA: náušnice, náhrdelníky, náramky, retiazky, krúžky alebo prívesky
-#            Retiazky, krúžky a prívesky sa ukážu aj v konfigurátore.
-# KRESBA: ako šperk vyzerá v konfigurátore. Pri retiazke jemná, článková alebo pancierová,
-#         pri krúžku hladký, zdobený alebo oválny. Pri prívesku s fotkou sa použije fotka.
+#        Viac fotiek oddeľte čiarkou, na stránke produktu sa posúvajú prstom. Ak je riadok prázdny, ukáže sa kresba.
+# SKLADOM: počet kusov. Pri 0 sa ukáže Nie je skladom a produkt sa nedá kúpiť.
+#          Náušnice s prepletenými očkami majú 0 iba na SKÚŠKU, napíšte skutočný počet.
+# ROZMERY: tabuľka na stránke produktu. Každý riadok napíšte ako  Šírka = 10 mm
+# KATEGÓRIA: náušnice, náhrdelníky, náramky, prstene, retiazky, krúžky alebo prívesky
+#            Retiazky a krúžky sa ukážu iba v konfigurátore, prívesky aj samostatne.
+# SKUPINA: iba pri príveskoch. Rovnaký názov ich dá na stránke k sebe. Novú skupinu
+#          vytvoríte tým, že sem napíšete nový názov. Skupiny idú v poradí ako v zozname.
+# SKUPINY PRÍVESKOV: krátka veta pod názvom skupiny. Pri premenovaní zmeňte názov aj tam.
+# KRESBA: iba pri retiazke (rolo, anker, anker široká) a pri krúžku (hladký, zdobený, oválny).
+# ZÁKLADNÝ MATERIÁL: nepovinné, ukáže sa v tabuľke, len keď ho vyplníte, napríklad mosadz.
+# SÉRIA a FARBA: ten istý šperk vo viacerých farbách, zákazník si medzi nimi prepína.
+# ZĽAVA: napíšte napríklad 15 %. Do CENA patrí pôvodná cena, zľavnenú stránka vypočíta sama,
+#        aj v košíku. Pôvodná má byť najnižšia cena za posledných 30 dní pred zľavou.
+#        Bez zľavy riadok vymažte. Zľava pri Visiacich polárkach je iba SKÚŠOBNÁ:
+#        pred spustením ju zmeňte na skutočnú alebo vymažte.
+# CENY, SKLADOM a rozmery s hodnotou približne sú dočasné. Pred spustením ich prepíšte.
 
-E-MAIL:
-TELEFÓN:
+# E-MAIL a TELEFÓN sú vymyslené na skúšku. Pred spustením napíšte skutočné.
+E-MAIL: podpora@yutsu.sk
+TELEFÓN: +421 000 000 000
+HODINY PODPORY: pondelok až piatok od 9:00 do 17:00
 INSTAGRAM:
+
+# Údaje do obchodných podmienok a ochrany osobných údajov. Kým chýba PREDÁVAJÚCI,
+# na týchto stránkach je oznam, že ide o predbežné znenie.
+PREDÁVAJÚCI:
+SÍDLO:
+IČO:
+DIČ:
+ZÁPIS V REGISTRI:
+PODMIENKY PLATIA OD:
+
 MINIMUM KUSOV: 3
+DORUČENIE: 3 až 4 pracovné dni
 DOPRAVA: Výdajné miesto = 2,99, Kuriér na adresu = 3,99
+
+SKUPINY PRÍVESKOV:
+Klenotnica = Farebné kamene, ktoré pôsobia ako zdedený poklad.
+Hviezdny prach = Drobné iskry, ktoré chytia každé svetlo.
+Moje iniciály = Písmeno, ktoré patrí len vám.
+Šťastné znamenia = Malé symboly, ktoré držia palce.
+Morské poklady = Kúsok leta na každý deň.
+Moje záľuby = To, čo vás baví, vždy pri sebe.
 
 O NÁS:
 YUTSU. je značka pre všetkých, ktorí veria, že aj malý detail môže mať veľký význam.
@@ -35,54 +70,34 @@ KATEGÓRIA: náramky
 SKLADOM: 10
 FOTKA: naramok1.jpg
 POPIS: Elegantný šperk zo striebra 925 so žiarivými zirkónmi a ochrannou povrchovou vrstvou, ktorá pomáha predchádzať zmene farby. Nadčasový dizajn na každodenné nosenie aj výnimočné príležitosti.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
 
 ---
-NÁZOV: Zlaté náušnice so zirkónmi
+NÁZOV: Pozlátené náušnice so zirkónmi
 CENA: 9,99
 KATEGÓRIA: náušnice
 SKLADOM: 10
-FOTKA: nausnice1.jpg
-POPIS: Oblé náušnice husto posiate žiarivými zirkónmi. Sem doplňte materiál a rozmery.
+FOTKA: nausnice1.jpg, nausnice1-a, nausnice1-b
+POPIS: Oblé náušnice husto posiate žiarivými zirkónmi.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
 
 ---
 NÁZOV: Zatočené náušnice so zirkónmi
 CENA: 9,99
 KATEGÓRIA: náušnice
 SKLADOM: 10
-FOTKA: nausnice2.jpg
-POPIS: Jemne zatočené náušnice s dvoma radmi zirkónov. Sem doplňte materiál a rozmery.
-
----
-NÁZOV: Náušnice 3
-CENA: 9,99
-KATEGÓRIA: náušnice
-SKLADOM: 10
-FOTKA:
-POPIS: Sem napíšte krátky popis produktu.
-
----
-NÁZOV: Náušnice 4
-CENA: 9,99
-KATEGÓRIA: náušnice
-SKLADOM: 10
-FOTKA:
-POPIS: Sem napíšte krátky popis produktu.
-
----
-NÁZOV: Náušnice 5
-CENA: 9,99
-KATEGÓRIA: náušnice
-SKLADOM: 10
-FOTKA:
-POPIS: Sem napíšte krátky popis produktu.
-
----
-NÁZOV: Náušnice 6
-CENA: 9,99
-KATEGÓRIA: náušnice
-SKLADOM: 10
-FOTKA:
-POPIS: Sem napíšte krátky popis produktu.
+FOTKA: nausnice2.jpg, nausnice2-a, nausnice2-b
+POPIS: Jemne zatočené náušnice s dvoma radmi zirkónov.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
 
 ---
 NÁZOV: Náhrdelník s kvetom a kameňmi
@@ -90,302 +105,1400 @@ CENA: 14,99
 KATEGÓRIA: náhrdelníky
 SKLADOM: 10
 FOTKA: nahrdelnik1.jpg
-POPIS: Náhrdelník s krúžkom a tromi príveskami: kvet, jantárový a modrý kameň. Sem doplňte materiál a rozmery.
+POPIS: Náhrdelník s krúžkom a tromi príveskami: kvet, jantárový a modrý kameň.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
 
 ---
-NÁZOV: Náhrdelník 2
-CENA: 9,99
-KATEGÓRIA: náhrdelníky
-SKLADOM: 10
-FOTKA:
-POPIS: Sem napíšte krátky popis produktu.
-
----
-NÁZOV: Náhrdelník 3
-CENA: 9,99
-KATEGÓRIA: náhrdelníky
-SKLADOM: 10
-FOTKA:
-POPIS: Sem napíšte krátky popis produktu.
-
----
-NÁZOV: Náhrdelník 4
-CENA: 9,99
-KATEGÓRIA: náhrdelníky
-SKLADOM: 10
-FOTKA:
-POPIS: Sem napíšte krátky popis produktu.
-
----
-NÁZOV: Náhrdelník 5
-CENA: 9,99
-KATEGÓRIA: náhrdelníky
-SKLADOM: 10
-FOTKA:
-POPIS: Sem napíšte krátky popis produktu.
-
----
-NÁZOV: Náhrdelník 6
-CENA: 9,99
-KATEGÓRIA: náhrdelníky
-SKLADOM: 10
-FOTKA:
-POPIS: Sem napíšte krátky popis produktu.
-
----
-NÁZOV: Náramok 2
-CENA: 9,99
-KATEGÓRIA: náramky
-SKLADOM: 10
-FOTKA:
-POPIS: Sem napíšte krátky popis produktu.
-
----
-NÁZOV: Náramok 3
-CENA: 9,99
-KATEGÓRIA: náramky
-SKLADOM: 10
-FOTKA:
-POPIS: Sem napíšte krátky popis produktu.
-
----
-NÁZOV: Náramok 4
-CENA: 9,99
-KATEGÓRIA: náramky
-SKLADOM: 10
-FOTKA:
-POPIS: Sem napíšte krátky popis produktu.
-
----
-NÁZOV: Jemná retiazka
-CENA: 6,99
+NÁZOV: Retiazka rolo
+CENA: 12,99
 KATEGÓRIA: retiazky
 SKLADOM: 10
-FOTKA:
-KRESBA: jemná
-POPIS: Sem napíšte krátky popis produktu.
+KRESBA: rolo
+POPIS: Okrúhle očká, šírka 1,5 mm.
 
 ---
-NÁZOV: Článková retiazka
-CENA: 7,99
+NÁZOV: Retiazka anker
+CENA: 12,99
 KATEGÓRIA: retiazky
 SKLADOM: 10
-FOTKA:
-KRESBA: článková
-POPIS: Sem napíšte krátky popis produktu.
+KRESBA: anker
+POPIS: Podlhovasté hranaté očká, šírka 1,5 mm.
 
 ---
-NÁZOV: Pancierová retiazka
-CENA: 8,99
+NÁZOV: Širšia retiazka anker
+CENA: 12,99
 KATEGÓRIA: retiazky
 SKLADOM: 10
-FOTKA:
-KRESBA: pancierová
-POPIS: Sem napíšte krátky popis produktu.
+KRESBA: anker široká
+POPIS: Podlhovasté hranaté očká, šírka 2,5 mm.
 
 ---
 NÁZOV: Hladký krúžok
-CENA: 3,99
+CENA: 7,99
 KATEGÓRIA: krúžky
 SKLADOM: 10
-FOTKA:
 KRESBA: hladký
-POPIS: Sem napíšte krátky popis produktu.
+POPIS: Okrúhly otvárací krúžok, 12 × 12 mm.
 
 ---
 NÁZOV: Zdobený krúžok
-CENA: 5,99
+CENA: 8,99
 KATEGÓRIA: krúžky
 SKLADOM: 10
-FOTKA:
 KRESBA: zdobený
-POPIS: Sem napíšte krátky popis produktu.
+POPIS: Otvárací krúžok s kamienkami.
 
 ---
 NÁZOV: Oválny krúžok
-CENA: 4,99
+CENA: 7,99
 KATEGÓRIA: krúžky
 SKLADOM: 10
-FOTKA:
 KRESBA: oválny
-POPIS: Sem napíšte krátky popis produktu.
+POPIS: Oválny otvárací krúžok, 16 × 9 mm.
 
 ---
-NÁZOV: Hviezda
-CENA: 2,99
-KATEGÓRIA: prívesky
-SKLADOM: 10
-FOTKA:
-KRESBA: hviezda
-POPIS: Sem napíšte krátky popis produktu.
-
----
-NÁZOV: Perla
-CENA: 3,49
-KATEGÓRIA: prívesky
-SKLADOM: 10
-FOTKA:
-KRESBA: perla
-POPIS: Sem napíšte krátky popis produktu.
-
----
-NÁZOV: Srdce
-CENA: 2,49
-KATEGÓRIA: prívesky
-SKLADOM: 10
-FOTKA:
-KRESBA: srdce
-POPIS: Sem napíšte krátky popis produktu.
-
----
-NÁZOV: Mesiac
-CENA: 2,99
-KATEGÓRIA: prívesky
-SKLADOM: 10
-FOTKA:
-KRESBA: mesiac
-POPIS: Sem napíšte krátky popis produktu.
-
----
-NÁZOV: Krížik
-CENA: 2,99
-KATEGÓRIA: prívesky
-SKLADOM: 10
-FOTKA:
-KRESBA: krížik
-POPIS: Sem napíšte krátky popis produktu.
-
----
-NÁZOV: Oko
-CENA: 3,49
-KATEGÓRIA: prívesky
-SKLADOM: 10
-FOTKA:
-KRESBA: oko
-POPIS: Sem napíšte krátky popis produktu.
-
----
-NÁZOV: Mušľa
-CENA: 2,49
-KATEGÓRIA: prívesky
-SKLADOM: 10
-FOTKA:
-KRESBA: mušľa
-POPIS: Sem napíšte krátky popis produktu.
-
----
-NÁZOV: Kvet
-CENA: 2,99
-KATEGÓRIA: prívesky
-SKLADOM: 10
-FOTKA:
-KRESBA: kvet
-POPIS: Sem napíšte krátky popis produktu.
-
----
-NÁZOV: Motýľ
-CENA: 3,49
-KATEGÓRIA: prívesky
-SKLADOM: 10
-FOTKA:
-KRESBA: motýľ
-POPIS: Sem napíšte krátky popis produktu.
-
----
-NÁZOV: Kľúč
-CENA: 1,99
-KATEGÓRIA: prívesky
-SKLADOM: 10
-FOTKA:
-KRESBA: kľúč
-POPIS: Sem napíšte krátky popis produktu.
-
----
-NÁZOV: Koruna
-CENA: 2,99
-KATEGÓRIA: prívesky
-SKLADOM: 10
-FOTKA:
-KRESBA: koruna
-POPIS: Sem napíšte krátky popis produktu.
-
----
-NÁZOV: Slnko
-CENA: 3,49
-KATEGÓRIA: prívesky
-SKLADOM: 10
-FOTKA:
-KRESBA: slnko
-POPIS: Sem napíšte krátky popis produktu.
-
----
-NÁZOV: Lístok
-CENA: 1,99
-KATEGÓRIA: prívesky
-SKLADOM: 10
-FOTKA:
-KRESBA: lístok
-POPIS: Sem napíšte krátky popis produktu.
-
----
-NÁZOV: Modrá kvapka
+NÁZOV: Číra kvapka
 CENA: 3,99
 KATEGÓRIA: prívesky
+SKUPINA: Klenotnica
 SKLADOM: 10
-FOTKA:
-KRESBA: kvapka
-POPIS: Sem napíšte krátky popis produktu.
+FOTKA: cira-kvapka
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
 
 ---
-NÁZOV: Zelený kameň
+NÁZOV: Medová kvapka
 CENA: 3,99
 KATEGÓRIA: prívesky
+SKUPINA: Klenotnica
 SKLADOM: 10
-FOTKA:
-KRESBA: smaragd
-POPIS: Sem napíšte krátky popis produktu.
+FOTKA: medova-kvapka
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
 
 ---
-NÁZOV: Modrý kameň
+NÁZOV: Ľadová kvapka
+CENA: 3,99
+KATEGÓRIA: prívesky
+SKUPINA: Klenotnica
+SKLADOM: 10
+FOTKA: ladova-kvapka
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Nočná modrá kvapka
+CENA: 3,99
+KATEGÓRIA: prívesky
+SKUPINA: Klenotnica
+SKLADOM: 10
+FOTKA: nocna-modra-kvapka
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Zelená kvapka
+CENA: 3,99
+KATEGÓRIA: prívesky
+SKUPINA: Klenotnica
+SKLADOM: 10
+FOTKA: zelena-kvapka
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Fialová kvapka
+CENA: 3,99
+KATEGÓRIA: prívesky
+SKUPINA: Klenotnica
+SKLADOM: 10
+FOTKA: fialova-kvapka
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Slivková kvapka
+CENA: 3,99
+KATEGÓRIA: prívesky
+SKUPINA: Klenotnica
+SKLADOM: 10
+FOTKA: slivkova-kvapka
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Oranžová kvapka
+CENA: 3,99
+KATEGÓRIA: prívesky
+SKUPINA: Klenotnica
+SKLADOM: 10
+FOTKA: oranzova-kvapka
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Púdrová kvapka
+CENA: 3,99
+KATEGÓRIA: prívesky
+SKUPINA: Klenotnica
+SKLADOM: 10
+FOTKA: pudrova-kvapka
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Ružová kvapka
+CENA: 3,99
+KATEGÓRIA: prívesky
+SKUPINA: Klenotnica
+SKLADOM: 10
+FOTKA: ruzova-kvapka
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Malinová kvapka
+CENA: 3,99
+KATEGÓRIA: prívesky
+SKUPINA: Klenotnica
+SKLADOM: 10
+FOTKA: malinova-kvapka
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Červená kvapka
+CENA: 3,99
+KATEGÓRIA: prívesky
+SKUPINA: Klenotnica
+SKLADOM: 10
+FOTKA: cervena-kvapka
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Iskrivá kvapka
+CENA: 3,99
+KATEGÓRIA: prívesky
+SKUPINA: Klenotnica
+SKLADOM: 10
+FOTKA: iskriva-kvapka
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Iskrivý kruh
+CENA: 3,99
+KATEGÓRIA: prívesky
+SKUPINA: Klenotnica
+SKLADOM: 10
+FOTKA: iskrivy-kruh
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Iskrivé srdce
+CENA: 3,99
+KATEGÓRIA: prívesky
+SKUPINA: Klenotnica
+SKLADOM: 10
+FOTKA: iskrive-srdce
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Iskrivý obdĺžnik
+CENA: 3,99
+KATEGÓRIA: prívesky
+SKUPINA: Klenotnica
+SKLADOM: 10
+FOTKA: iskrivy-obdlznik
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Iskrivý ovál
+CENA: 3,99
+KATEGÓRIA: prívesky
+SKUPINA: Klenotnica
+SKLADOM: 10
+FOTKA: iskrivy-oval
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Iskrivý lupienok
+CENA: 3,99
+KATEGÓRIA: prívesky
+SKUPINA: Klenotnica
+SKLADOM: 10
+FOTKA: iskrivy-lupienok
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Zelená slza
+CENA: 3,99
+KATEGÓRIA: prívesky
+SKUPINA: Klenotnica
+SKLADOM: 10
+FOTKA: zelena-slza
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Fialová slza
+CENA: 3,99
+KATEGÓRIA: prívesky
+SKUPINA: Klenotnica
+SKLADOM: 10
+FOTKA: fialova-slza
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Čierna slza
+CENA: 3,99
+KATEGÓRIA: prívesky
+SKUPINA: Klenotnica
+SKLADOM: 10
+FOTKA: cierna-slza
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Okrúhla perla
+CENA: 3,99
+KATEGÓRIA: prívesky
+SKUPINA: Klenotnica
+SKLADOM: 10
+FOTKA: okruhla-perla
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Veľká perla
+CENA: 3,99
+KATEGÓRIA: prívesky
+SKUPINA: Klenotnica
+SKLADOM: 10
+FOTKA: velka-perla
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Oko s mihalnicami
+CENA: 3,99
+KATEGÓRIA: prívesky
+SKUPINA: Klenotnica
+SKLADOM: 10
+FOTKA: oko-s-mihalnicami
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Doštička s hviezdou
+CENA: 3,99
+KATEGÓRIA: prívesky
+SKUPINA: Klenotnica
+SKLADOM: 10
+FOTKA: dosticka-s-hviezdou
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Kvapka s hviezdou
+CENA: 3,99
+KATEGÓRIA: prívesky
+SKUPINA: Klenotnica
+SKLADOM: 10
+FOTKA: kvapka-s-hviezdou
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Plochá perla
+CENA: 3,99
+KATEGÓRIA: prívesky
+SKUPINA: Klenotnica
+SKLADOM: 10
+FOTKA: plocha-perla
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Dlhá perla
+CENA: 3,99
+KATEGÓRIA: prívesky
+SKUPINA: Klenotnica
+SKLADOM: 10
+FOTKA: dlha-perla
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Farebný had
+CENA: 3,99
+KATEGÓRIA: prívesky
+SKUPINA: Klenotnica
+SKLADOM: 10
+FOTKA: farebny-had
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Červený ovál
+CENA: 3,99
+KATEGÓRIA: prívesky
+SKUPINA: Klenotnica
+SKLADOM: 10
+FOTKA: cerveny-oval
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Fialové očko
+CENA: 3,99
+KATEGÓRIA: prívesky
+SKUPINA: Klenotnica
+SKLADOM: 10
+FOTKA: fialove-ocko
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Tyrkysový obdĺžnik
+CENA: 3,99
+KATEGÓRIA: prívesky
+SKUPINA: Klenotnica
+SKLADOM: 10
+FOTKA: tyrkysovy-obdlznik
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Číra slza v ráme
+CENA: 3,99
+KATEGÓRIA: prívesky
+SKUPINA: Klenotnica
+SKLADOM: 10
+FOTKA: cira-slza-v-rame
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Zelené očko
+CENA: 3,99
+KATEGÓRIA: prívesky
+SKUPINA: Klenotnica
+SKLADOM: 10
+FOTKA: zelene-ocko
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Fialový kosoštvorec
+CENA: 3,99
+KATEGÓRIA: prívesky
+SKUPINA: Klenotnica
+SKLADOM: 10
+FOTKA: fialovy-kosostvorec
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Ružové očko
+CENA: 3,99
+KATEGÓRIA: prívesky
+SKUPINA: Klenotnica
+SKLADOM: 10
+FOTKA: ruzove-ocko
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Olivový kosoštvorec
+CENA: 3,99
+KATEGÓRIA: prívesky
+SKUPINA: Klenotnica
+SKLADOM: 10
+FOTKA: olivovy-kosostvorec
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Modrý ovál
+CENA: 3,99
+KATEGÓRIA: prívesky
+SKUPINA: Klenotnica
+SKLADOM: 10
+FOTKA: modry-oval
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Ružový ovál
+CENA: 3,99
+KATEGÓRIA: prívesky
+SKUPINA: Klenotnica
+SKLADOM: 10
+FOTKA: ruzovy-oval
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Žltý obdĺžnik
+CENA: 3,99
+KATEGÓRIA: prívesky
+SKUPINA: Klenotnica
+SKLADOM: 10
+FOTKA: zlty-obdlznik
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Tyrkysová slza
+CENA: 3,99
+KATEGÓRIA: prívesky
+SKUPINA: Klenotnica
+SKLADOM: 10
+FOTKA: tyrkysova-slza
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Broskyňová kvapka
 CENA: 3,49
 KATEGÓRIA: prívesky
+SKUPINA: Klenotnica
 SKLADOM: 10
-FOTKA:
-KRESBA: akvamarín
-POPIS: Sem napíšte krátky popis produktu.
+FOTKA: broskynova-kvapka
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
 
 ---
-NÁZOV: Ružové srdce
-CENA: 3,99
+NÁZOV: Okrúhly kameň v ráme
+CENA: 3,49
 KATEGÓRIA: prívesky
+SKUPINA: Klenotnica
 SKLADOM: 10
-FOTKA:
-KRESBA: ružový
-POPIS: Sem napíšte krátky popis produktu.
+FOTKA: okruhly-kamen-v-rame
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
 
 ---
-NÁZOV: Medailón
-CENA: 2,49
+NÁZOV: Žiarivý ovál
+CENA: 4,99
 KATEGÓRIA: prívesky
+SKUPINA: Hviezdny prach
 SKLADOM: 10
-FOTKA:
-KRESBA: medailón
-POPIS: Sem napíšte krátky popis produktu.
+FOTKA: ziarivy-oval
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
 
 ---
-NÁZOV: Nekonečno
-CENA: 1,99
+NÁZOV: Žiarivý široký obdĺžnik
+CENA: 4,99
 KATEGÓRIA: prívesky
+SKUPINA: Hviezdny prach
 SKLADOM: 10
-FOTKA:
-KRESBA: nekonečno
-POPIS: Sem napíšte krátky popis produktu.
+FOTKA: ziarivy-siroky-obdlznik
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
 
 ---
-NÁZOV: Minca s hviezdou
+NÁZOV: Žiarivý obdĺžnik
+CENA: 4,99
+KATEGÓRIA: prívesky
+SKUPINA: Hviezdny prach
+SKLADOM: 10
+FOTKA: ziarivy-obdlznik
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Žiarivá kvapka
+CENA: 4,99
+KATEGÓRIA: prívesky
+SKUPINA: Hviezdny prach
+SKLADOM: 10
+FOTKA: ziariva-kvapka
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Písmeno A
 CENA: 2,99
 KATEGÓRIA: prívesky
+SKUPINA: Moje iniciály
 SKLADOM: 10
-FOTKA:
-KRESBA: minca
-POPIS: Sem napíšte krátky popis produktu.
+FOTKA: pismeno-a
+POPIS: Písmeno A vykladané drobnými kamienkami.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Písmeno B
+CENA: 2,99
+KATEGÓRIA: prívesky
+SKUPINA: Moje iniciály
+SKLADOM: 10
+FOTKA: pismeno-b
+POPIS: Písmeno B vykladané drobnými kamienkami.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Písmeno C
+CENA: 2,99
+KATEGÓRIA: prívesky
+SKUPINA: Moje iniciály
+SKLADOM: 10
+FOTKA: pismeno-c
+POPIS: Písmeno C vykladané drobnými kamienkami.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Písmeno D
+CENA: 2,99
+KATEGÓRIA: prívesky
+SKUPINA: Moje iniciály
+SKLADOM: 10
+FOTKA: pismeno-d
+POPIS: Písmeno D vykladané drobnými kamienkami.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Písmeno E
+CENA: 2,99
+KATEGÓRIA: prívesky
+SKUPINA: Moje iniciály
+SKLADOM: 10
+FOTKA: pismeno-e
+POPIS: Písmeno E vykladané drobnými kamienkami.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Písmeno F
+CENA: 2,99
+KATEGÓRIA: prívesky
+SKUPINA: Moje iniciály
+SKLADOM: 10
+FOTKA: pismeno-f
+POPIS: Písmeno F vykladané drobnými kamienkami.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Písmeno G
+CENA: 2,99
+KATEGÓRIA: prívesky
+SKUPINA: Moje iniciály
+SKLADOM: 10
+FOTKA: pismeno-g
+POPIS: Písmeno G vykladané drobnými kamienkami.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Písmeno H
+CENA: 2,99
+KATEGÓRIA: prívesky
+SKUPINA: Moje iniciály
+SKLADOM: 10
+FOTKA: pismeno-h
+POPIS: Písmeno H vykladané drobnými kamienkami.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Písmeno I
+CENA: 2,99
+KATEGÓRIA: prívesky
+SKUPINA: Moje iniciály
+SKLADOM: 10
+FOTKA: pismeno-i
+POPIS: Písmeno I vykladané drobnými kamienkami.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Písmeno J
+CENA: 2,99
+KATEGÓRIA: prívesky
+SKUPINA: Moje iniciály
+SKLADOM: 10
+FOTKA: pismeno-j
+POPIS: Písmeno J vykladané drobnými kamienkami.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Písmeno K
+CENA: 2,99
+KATEGÓRIA: prívesky
+SKUPINA: Moje iniciály
+SKLADOM: 10
+FOTKA: pismeno-k
+POPIS: Písmeno K vykladané drobnými kamienkami.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Písmeno L
+CENA: 2,99
+KATEGÓRIA: prívesky
+SKUPINA: Moje iniciály
+SKLADOM: 10
+FOTKA: pismeno-l
+POPIS: Písmeno L vykladané drobnými kamienkami.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Písmeno M
+CENA: 2,99
+KATEGÓRIA: prívesky
+SKUPINA: Moje iniciály
+SKLADOM: 10
+FOTKA: pismeno-m
+POPIS: Písmeno M vykladané drobnými kamienkami.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Písmeno N
+CENA: 2,99
+KATEGÓRIA: prívesky
+SKUPINA: Moje iniciály
+SKLADOM: 10
+FOTKA: pismeno-n
+POPIS: Písmeno N vykladané drobnými kamienkami.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Písmeno O
+CENA: 2,99
+KATEGÓRIA: prívesky
+SKUPINA: Moje iniciály
+SKLADOM: 10
+FOTKA: pismeno-o
+POPIS: Písmeno O vykladané drobnými kamienkami.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Písmeno P
+CENA: 2,99
+KATEGÓRIA: prívesky
+SKUPINA: Moje iniciály
+SKLADOM: 10
+FOTKA: pismeno-p
+POPIS: Písmeno P vykladané drobnými kamienkami.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Písmeno Q
+CENA: 2,99
+KATEGÓRIA: prívesky
+SKUPINA: Moje iniciály
+SKLADOM: 10
+FOTKA: pismeno-q
+POPIS: Písmeno Q vykladané drobnými kamienkami.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Písmeno R
+CENA: 2,99
+KATEGÓRIA: prívesky
+SKUPINA: Moje iniciály
+SKLADOM: 10
+FOTKA: pismeno-r
+POPIS: Písmeno R vykladané drobnými kamienkami.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Písmeno S
+CENA: 2,99
+KATEGÓRIA: prívesky
+SKUPINA: Moje iniciály
+SKLADOM: 10
+FOTKA: pismeno-s
+POPIS: Písmeno S vykladané drobnými kamienkami.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Písmeno T
+CENA: 2,99
+KATEGÓRIA: prívesky
+SKUPINA: Moje iniciály
+SKLADOM: 10
+FOTKA: pismeno-t
+POPIS: Písmeno T vykladané drobnými kamienkami.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Písmeno U
+CENA: 2,99
+KATEGÓRIA: prívesky
+SKUPINA: Moje iniciály
+SKLADOM: 10
+FOTKA: pismeno-u
+POPIS: Písmeno U vykladané drobnými kamienkami.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Písmeno V
+CENA: 2,99
+KATEGÓRIA: prívesky
+SKUPINA: Moje iniciály
+SKLADOM: 10
+FOTKA: pismeno-v
+POPIS: Písmeno V vykladané drobnými kamienkami.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Písmeno W
+CENA: 2,99
+KATEGÓRIA: prívesky
+SKUPINA: Moje iniciály
+SKLADOM: 10
+FOTKA: pismeno-w
+POPIS: Písmeno W vykladané drobnými kamienkami.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Písmeno X
+CENA: 2,99
+KATEGÓRIA: prívesky
+SKUPINA: Moje iniciály
+SKLADOM: 10
+FOTKA: pismeno-x
+POPIS: Písmeno X vykladané drobnými kamienkami.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Písmeno Y
+CENA: 2,99
+KATEGÓRIA: prívesky
+SKUPINA: Moje iniciály
+SKLADOM: 10
+FOTKA: pismeno-y
+POPIS: Písmeno Y vykladané drobnými kamienkami.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Písmeno Z
+CENA: 2,99
+KATEGÓRIA: prívesky
+SKUPINA: Moje iniciály
+SKLADOM: 10
+FOTKA: pismeno-z
+POPIS: Písmeno Z vykladané drobnými kamienkami.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Modré očko
+CENA: 3,49
+KATEGÓRIA: prívesky
+SKUPINA: Šťastné znamenia
+SKLADOM: 10
+FOTKA: modre-ocko
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Hviezda s modrým kameňom
+CENA: 3,49
+KATEGÓRIA: prívesky
+SKUPINA: Šťastné znamenia
+SKLADOM: 10
+FOTKA: hviezda-s-modrym-kamenom
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Polárka
+CENA: 3,49
+KATEGÓRIA: prívesky
+SKUPINA: Šťastné znamenia
+SKLADOM: 10
+FOTKA: polarka
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Oko s iskrou
+CENA: 3,49
+KATEGÓRIA: prívesky
+SKUPINA: Šťastné znamenia
+SKLADOM: 10
+FOTKA: oko-s-iskrou
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Srdce s iskrou
+CENA: 3,49
+KATEGÓRIA: prívesky
+SKUPINA: Šťastné znamenia
+SKLADOM: 10
+FOTKA: srdce-s-iskrou
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Doštička s polárkou
+CENA: 3,49
+KATEGÓRIA: prívesky
+SKUPINA: Šťastné znamenia
+SKLADOM: 10
+FOTKA: dosticka-s-polarkou
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Oko v hviezde
+CENA: 3,49
+KATEGÓRIA: prívesky
+SKUPINA: Šťastné znamenia
+SKLADOM: 10
+FOTKA: oko-v-hviezde
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Oko v slnku
+CENA: 3,49
+KATEGÓRIA: prívesky
+SKUPINA: Šťastné znamenia
+SKLADOM: 10
+FOTKA: oko-v-slnku
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Trblietavá hviezda
+CENA: 3,49
+KATEGÓRIA: prívesky
+SKUPINA: Šťastné znamenia
+SKLADOM: 10
+FOTKA: trblietava-hviezda
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Veľká hviezdica
+CENA: 3,49
+KATEGÓRIA: prívesky
+SKUPINA: Morské poklady
+SKLADOM: 10
+FOTKA: velka-hviezdica
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Točená hviezdica
+CENA: 3,49
+KATEGÓRIA: prívesky
+SKUPINA: Morské poklady
+SKLADOM: 10
+FOTKA: tocena-hviezdica
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Malá hviezdica
+CENA: 3,49
+KATEGÓRIA: prívesky
+SKUPINA: Morské poklady
+SKLADOM: 10
+FOTKA: mala-hviezdica
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Medúza
+CENA: 3,49
+KATEGÓRIA: prívesky
+SKUPINA: Morské poklady
+SKLADOM: 10
+FOTKA: meduza
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Chobotnička
+CENA: 3,49
+KATEGÓRIA: prívesky
+SKUPINA: Morské poklady
+SKLADOM: 10
+FOTKA: chobotnicka
+POPIS: Prívesok na otvárací krúžok YUTSU. Dá sa kedykoľvek vymeniť.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka =
+Výška =
+
+---
+NÁZOV: Široké kruhy s pásikmi kamienkov
+CENA: 9,99
+KATEGÓRIA: náušnice
+SKLADOM: 10
+FOTKA: siroke-kruhy-s-pasikmi-kamienkov, siroke-kruhy-s-pasikmi-kamienkov-a, siroke-kruhy-s-pasikmi-kamienkov-b
+POPIS: Výrazné ryhované kruhy, ktoré prepletajú pásiky žiarivých kamienkov. Galvanicky pozlátené 14-karátovým zlatom, s ochrannou vrstvou, odolné voči zmene farby.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka = približne 8 mm
+Výška = približne 16 mm
+Pozlátenie = 14-karátové zlato
+
+---
+NÁZOV: Kruhy s kvetmi
+CENA: 9,99
+KATEGÓRIA: náušnice
+SKLADOM: 10
+FOTKA: kruhy-s-kvetmi, kruhy-s-kvetmi-a, kruhy-s-kvetmi-b
+POPIS: Tri kvietky s kamienkami na jemnom kruhu. Galvanicky pozlátené 14-karátovým zlatom, s ochrannou vrstvou, odolné voči zmene farby.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka = približne 7 mm
+Výška = približne 16 mm
+Pozlátenie = 14-karátové zlato
+
+---
+NÁZOV: Kruhy s lupienkami
+CENA: 9,99
+KATEGÓRIA: náušnice
+SKLADOM: 10
+FOTKA: kruhy-s-lupienkami, kruhy-s-lupienkami-a, kruhy-s-lupienkami-b
+POPIS: Vzdušné kruhy poskladané z otvorených kvetov. Galvanicky pozlátené 14-karátovým zlatom, s ochrannou vrstvou, odolné voči zmene farby.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka = približne 8 mm
+Výška = približne 16 mm
+Pozlátenie = 14-karátové zlato
+
+---
+NÁZOV: Oblé náušnice s iskrami
+CENA: 9,99
+KATEGÓRIA: náušnice
+SKLADOM: 10
+FOTKA: oble-nausnice-s-iskrami, oble-nausnice-s-iskrami-a, oble-nausnice-s-iskrami-b
+POPIS: Oblý tvar s jemne štruktúrovaným povrchom a roztrúsenými kamienkami. Galvanicky pozlátené 14-karátovým zlatom, s ochrannou vrstvou, odolné voči zmene farby.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka = približne 9 mm
+Výška = približne 16 mm
+Pozlátenie = 14-karátové zlato
+
+---
+NÁZOV: Oblé náušnice posiate kamienkami
+CENA: 9,99
+KATEGÓRIA: náušnice
+SKLADOM: 10
+FOTKA: oble-nausnice-posiate-kamienkami, oble-nausnice-posiate-kamienkami-a, oble-nausnice-posiate-kamienkami-b
+POPIS: Oblý tvar husto posiaty kamienkami rôznych veľkostí. Galvanicky pozlátené 14-karátovým zlatom, s ochrannou vrstvou, odolné voči zmene farby.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka = približne 9 mm
+Výška = približne 16 mm
+Pozlátenie = 14-karátové zlato
+
+---
+NÁZOV: Prepletené kruhy s iskrami
+CENA: 9,99
+KATEGÓRIA: náušnice
+SKLADOM: 10
+FOTKA: prepletene-kruhy-s-iskrami, prepletene-kruhy-s-iskrami-a, prepletene-kruhy-s-iskrami-b
+POPIS: Prepletené očká s kamienkami, ktoré akoby viseli vo vzduchu. Galvanicky pozlátené 14-karátovým zlatom, s ochrannou vrstvou, odolné voči zmene farby.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka = približne 8 mm
+Výška = približne 17 mm
+Pozlátenie = 14-karátové zlato
+
+---
+NÁZOV: Náušnice s retiazkovými očkami
+CENA: 9,99
+KATEGÓRIA: náušnice
+SKLADOM: 10
+FOTKA: nausnice-s-retiazkovymi-ockami, nausnice-s-retiazkovymi-ockami-a, nausnice-s-retiazkovymi-ockami-b
+POPIS: Veľké očká, jedno hladké a druhé vykladané kamienkami. Galvanicky pozlátené 14-karátovým zlatom, s ochrannou vrstvou, odolné voči zmene farby.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka = približne 8 mm
+Výška = približne 19 mm
+Pozlátenie = 14-karátové zlato
+
+---
+NÁZOV: Široké náušnice s vlnami kamienkov
+CENA: 9,99
+KATEGÓRIA: náušnice
+SKLADOM: 10
+FOTKA: siroke-nausnice-s-vlnami-kamienkov, siroke-nausnice-s-vlnami-kamienkov-a, siroke-nausnice-s-vlnami-kamienkov-b
+POPIS: Rady kamienkov, ktoré sa vlnia po širokom oblúku. Galvanicky pozlátené 14-karátovým zlatom, s ochrannou vrstvou, odolné voči zmene farby.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka = približne 10 mm
+Výška = približne 18 mm
+Pozlátenie = 14-karátové zlato
+
+---
+NÁZOV: Visiace krúžky s kamienkami
+CENA: 9,99
+KATEGÓRIA: náušnice
+SKLADOM: 10
+FOTKA: visiace-kruzky-s-kamienkami, visiace-kruzky-s-kamienkami-a, visiace-kruzky-s-kamienkami-b
+POPIS: Dvojica jemných krúžkov, ktoré sa pri pohybe trblietajú. Galvanicky pozlátené 14-karátovým zlatom, s ochrannou vrstvou, odolné voči zmene farby.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka = približne 12 mm
+Výška = približne 24 mm
+Pozlátenie = 14-karátové zlato
+
+---
+NÁZOV: Kruhy so zeleným kameňom
+CENA: 9,99
+KATEGÓRIA: náušnice
+SKLADOM: 10
+FOTKA: kruhy-so-zelenym-kamenom, kruhy-so-zelenym-kamenom-a, kruhy-so-zelenym-kamenom-b
+POPIS: Hranatý zelený kameň a pod ním dva menšie v jemnom ráme. Galvanicky pozlátené 14-karátovým zlatom, s ochrannou vrstvou, odolné voči zmene farby.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka = približne 7 mm
+Výška = približne 17 mm
+Pozlátenie = 14-karátové zlato
+
+---
+NÁZOV: Široké kruhy so srdcom a kvetom
+CENA: 9,99
+KATEGÓRIA: náušnice
+SKLADOM: 10
+FOTKA: siroke-kruhy-so-srdcom-a-kvetom, siroke-kruhy-so-srdcom-a-kvetom-a, siroke-kruhy-so-srdcom-a-kvetom-b
+POPIS: Lesklé široké kruhy so srdcom a kvetom z kamienkov. Galvanicky pozlátené 14-karátovým zlatom, s ochrannou vrstvou, odolné voči zmene farby.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka = približne 7 mm
+Výška = približne 18 mm
+Pozlátenie = 14-karátové zlato
+
+---
+NÁZOV: Visiace polárky
+CENA: 9,99
+KATEGÓRIA: náušnice
+ZĽAVA: 15 %
+SKLADOM: 10
+FOTKA: visiace-polarky, visiace-polarky-a, visiace-polarky-b
+POPIS: Hviezda s dlhými lúčmi na malom kruhu. Galvanicky pozlátené 14-karátovým zlatom, s ochrannou vrstvou, odolné voči zmene farby.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka = približne 13 mm
+Výška = približne 30 mm
+Pozlátenie = 14-karátové zlato
+
+---
+NÁZOV: Náušnice s prepletenými očkami
+CENA: 9,99
+KATEGÓRIA: náušnice
+SKLADOM: 0
+FOTKA: nausnice-s-prepletenymi-ockami, nausnice-s-prepletenymi-ockami-a, nausnice-s-prepletenymi-ockami-b
+POPIS: Dve očká do seba, jedno hladké a druhé s kamienkami. Galvanicky pozlátené 14-karátovým zlatom, s ochrannou vrstvou, odolné voči zmene farby.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka = približne 6 mm
+Výška = približne 14 mm
+Pozlátenie = 14-karátové zlato
+
+---
+NÁZOV: Kruhy s hranatými kameňmi
+CENA: 9,99
+KATEGÓRIA: náušnice
+SKLADOM: 10
+FOTKA: kruhy-s-hranatymi-kamenmi, kruhy-s-hranatymi-kamenmi-a, kruhy-s-hranatymi-kamenmi-b
+POPIS: Rad čírych štvorcových kameňov, ktorý žiari z každej strany. Galvanicky pozlátené 14-karátovým zlatom, s ochrannou vrstvou, odolné voči zmene farby.
+ZÁKLADNÝ MATERIÁL:
+ROZMERY:
+Šírka = približne 5 mm
+Výška = približne 17 mm
+Pozlátenie = 14-karátové zlato
+
+---
+NÁZOV: Retiazkový prsteň s kvapkou, biely
+CENA: 12,99
+KATEGÓRIA: prstene
+SÉRIA: prsteň s kvapkou
+FARBA: Biela farba
+SKLADOM: 10
+FOTKA: retiazkovy-prsten-biely
+POPIS: Jemná retiazka s iskrivým kameňom v tvare kvapky. Veľkosť si nastavíte posunutím guľôčky, takže sadne na každý prst.
+ZÁKLADNÝ MATERIÁL: striebro 925
+ROZMERY:
+Veľkosť = nastaviteľná
+Šírka kameňa =
+Výška kameňa =
+
+---
+NÁZOV: Retiazkový prsteň s kvapkou, žltý
+CENA: 12,99
+KATEGÓRIA: prstene
+SÉRIA: prsteň s kvapkou
+FARBA: Žltá farba
+SKLADOM: 10
+FOTKA: retiazkovy-prsten-zlty
+POPIS: Jemná retiazka s iskrivým kameňom v tvare kvapky. Veľkosť si nastavíte posunutím guľôčky, takže sadne na každý prst.
+ZÁKLADNÝ MATERIÁL: striebro 925
+ROZMERY:
+Veľkosť = nastaviteľná
+Šírka kameňa =
+Výška kameňa =
